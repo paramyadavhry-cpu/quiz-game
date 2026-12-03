@@ -15,3 +15,14 @@ A simple quiz game that runs in the browser console.
 
 ## Author
 Paramjeet Yadav
+
+## Output Screenshots
+
+### Correct answer
+![Correct](1.png)
+
+### Wrong answer
+![Wrong](2.png)
+
+### Final score
+![Final Score](3.png)
